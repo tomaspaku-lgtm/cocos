@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T20:42:16Z",
+  "updated_at": "2026-11-30T20:41:52Z",
   "snapshots": [
     {
       "date": "2026-10-22",
@@ -108,6 +108,15 @@
       "cash_usd": 1.75,
       "cash_usd_cable": 0,
       "invested_usd": 1682.4
+    },
+    {
+      "date": "2026-11-30",
+      "total_ars": 2927871.85,
+      "total_usd": 1767.35,
+      "cash_ars": 6121.53,
+      "cash_usd": 1.75,
+      "cash_usd_cable": 0,
+      "invested_usd": 1761.9
     }
   ],
   "movements": [
@@ -219,11 +228,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "97",
-      "price": "6.6100",
-      "value_usd": "641.17",
+      "price": "7.3600",
+      "value_usd": "713.92",
       "cost_usd": "574.78",
-      "pnl_usd": "66.39",
-      "pnl_pct": "0.115505"
+      "pnl_usd": "139.14",
+      "pnl_pct": "0.242075"
     },
     {
       "ticker": "YPFD",
@@ -231,11 +240,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "151",
-      "price": "3.5250",
-      "value_usd": "532.28",
+      "price": "3.5350",
+      "value_usd": "533.79",
       "cost_usd": "803.62",
-      "pnl_usd": "-271.34",
-      "pnl_pct": "-0.337647"
+      "pnl_usd": "-269.83",
+      "pnl_pct": "-0.335768"
     },
     {
       "ticker": "NVDA",
@@ -243,11 +252,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "53",
-      "price": "6.6300",
-      "value_usd": "351.39",
+      "price": "6.6700",
+      "value_usd": "353.51",
       "cost_usd": "516.77",
-      "pnl_usd": "-165.38",
-      "pnl_pct": "-0.320026"
+      "pnl_usd": "-163.26",
+      "pnl_pct": "-0.315924"
     },
     {
       "ticker": "GGAL",
@@ -255,11 +264,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "52",
-      "price": "3.0300",
-      "value_usd": "157.56",
+      "price": "3.0900",
+      "value_usd": "160.68",
       "cost_usd": "199.32",
-      "pnl_usd": "-41.76",
-      "pnl_pct": "-0.209512"
+      "pnl_usd": "-38.64",
+      "pnl_pct": "-0.193859"
     }
   ]
 }
