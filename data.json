@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:41:49Z",
+  "updated_at": "2026-12-04T20:41:58Z",
   "snapshots": [
     {
       "date": "2026-10-22",
@@ -144,6 +144,15 @@
       "cash_usd": 1.75,
       "cash_usd_cable": 0,
       "invested_usd": 1853.34
+    },
+    {
+      "date": "2026-12-04",
+      "total_ars": 3075316.44,
+      "total_usd": 1851.96,
+      "cash_ars": 6121.53,
+      "cash_usd": 1.75,
+      "cash_usd_cable": 0,
+      "invested_usd": 1846.52
     }
   ],
   "movements": [
@@ -255,11 +264,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "97",
-      "price": "8.6000",
-      "value_usd": "834.20",
+      "price": "8.6300",
+      "value_usd": "837.11",
       "cost_usd": "574.78",
-      "pnl_usd": "259.42",
-      "pnl_pct": "0.451338"
+      "pnl_usd": "262.33",
+      "pnl_pct": "0.456401"
     },
     {
       "ticker": "YPFD",
@@ -267,11 +276,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "151",
-      "price": "3.4700",
-      "value_usd": "523.97",
+      "price": "3.5450",
+      "value_usd": "535.29",
       "cost_usd": "803.62",
-      "pnl_usd": "-279.65",
-      "pnl_pct": "-0.347988"
+      "pnl_usd": "-268.33",
+      "pnl_pct": "-0.333902"
     },
     {
       "ticker": "NVDA",
@@ -279,11 +288,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "53",
-      "price": "6.6300",
-      "value_usd": "351.39",
+      "price": "6.1200",
+      "value_usd": "324.36",
       "cost_usd": "516.77",
-      "pnl_usd": "-165.38",
-      "pnl_pct": "-0.320026"
+      "pnl_usd": "-192.41",
+      "pnl_pct": "-0.372332"
     },
     {
       "ticker": "GGAL",
@@ -291,11 +300,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "52",
-      "price": "2.7650",
-      "value_usd": "143.78",
+      "price": "2.8800",
+      "value_usd": "149.76",
       "cost_usd": "199.32",
-      "pnl_usd": "-55.54",
-      "pnl_pct": "-0.278647"
+      "pnl_usd": "-49.56",
+      "pnl_pct": "-0.248645"
     }
   ]
 }
