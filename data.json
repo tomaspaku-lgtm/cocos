@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:41:58Z",
+  "updated_at": "2026-12-07T20:41:53Z",
   "snapshots": [
     {
       "date": "2026-10-22",
@@ -153,6 +153,15 @@
       "cash_usd": 1.75,
       "cash_usd_cable": 0,
       "invested_usd": 1846.52
+    },
+    {
+      "date": "2026-12-07",
+      "total_ars": 2941942.21,
+      "total_usd": 1775.42,
+      "cash_ars": 6121.53,
+      "cash_usd": 1.75,
+      "cash_usd_cable": 0,
+      "invested_usd": 1769.98
     }
   ],
   "movements": [
@@ -264,11 +273,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "97",
-      "price": "8.6300",
-      "value_usd": "837.11",
+      "price": "8.2200",
+      "value_usd": "797.34",
       "cost_usd": "574.78",
-      "pnl_usd": "262.33",
-      "pnl_pct": "0.456401"
+      "pnl_usd": "222.56",
+      "pnl_pct": "0.387209"
     },
     {
       "ticker": "YPFD",
@@ -276,11 +285,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "151",
-      "price": "3.5450",
-      "value_usd": "535.29",
+      "price": "3.4450",
+      "value_usd": "520.19",
       "cost_usd": "803.62",
-      "pnl_usd": "-268.33",
-      "pnl_pct": "-0.333902"
+      "pnl_usd": "-283.43",
+      "pnl_pct": "-0.352692"
     },
     {
       "ticker": "NVDA",
@@ -288,11 +297,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "53",
-      "price": "6.1200",
-      "value_usd": "324.36",
+      "price": "5.7700",
+      "value_usd": "305.81",
       "cost_usd": "516.77",
-      "pnl_usd": "-192.41",
-      "pnl_pct": "-0.372332"
+      "pnl_usd": "-210.96",
+      "pnl_pct": "-0.408228"
     },
     {
       "ticker": "GGAL",
@@ -300,11 +309,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "52",
-      "price": "2.8800",
-      "value_usd": "149.76",
+      "price": "2.8200",
+      "value_usd": "146.64",
       "cost_usd": "199.32",
-      "pnl_usd": "-49.56",
-      "pnl_pct": "-0.248645"
+      "pnl_usd": "-52.68",
+      "pnl_pct": "-0.264299"
     }
   ]
 }
