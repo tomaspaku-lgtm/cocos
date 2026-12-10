@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:41:42Z",
+  "updated_at": "2026-12-10T20:41:48Z",
   "snapshots": [
     {
       "date": "2026-10-22",
@@ -171,6 +171,15 @@
       "cash_usd": 1.75,
       "cash_usd_cable": 0,
       "invested_usd": 1802.91
+    },
+    {
+      "date": "2026-12-10",
+      "total_ars": 2956193.18,
+      "total_usd": 1787.44,
+      "cash_ars": 6121.53,
+      "cash_usd": 1.75,
+      "cash_usd_cable": 0,
+      "invested_usd": 1781.99
     }
   ],
   "movements": [
@@ -282,11 +291,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "97",
-      "price": "8.4800",
-      "value_usd": "822.56",
+      "price": "8.1800",
+      "value_usd": "793.46",
       "cost_usd": "574.78",
-      "pnl_usd": "247.78",
-      "pnl_pct": "0.431087"
+      "pnl_usd": "218.68",
+      "pnl_pct": "0.380459"
     },
     {
       "ticker": "YPFD",
@@ -294,11 +303,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "151",
-      "price": "3.5050",
-      "value_usd": "529.25",
+      "price": "3.5650",
+      "value_usd": "538.32",
       "cost_usd": "803.62",
-      "pnl_usd": "-274.37",
-      "pnl_pct": "-0.341418"
+      "pnl_usd": "-265.30",
+      "pnl_pct": "-0.330131"
     },
     {
       "ticker": "NVDA",
@@ -306,11 +315,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "53",
-      "price": "5.7200",
-      "value_usd": "303.16",
+      "price": "5.6100",
+      "value_usd": "297.33",
       "cost_usd": "516.77",
-      "pnl_usd": "-213.61",
-      "pnl_pct": "-0.413356"
+      "pnl_usd": "-219.44",
+      "pnl_pct": "-0.424638"
     },
     {
       "ticker": "GGAL",
@@ -318,11 +327,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "52",
-      "price": "2.8450",
-      "value_usd": "147.94",
+      "price": "2.9400",
+      "value_usd": "152.88",
       "cost_usd": "199.32",
-      "pnl_usd": "-51.38",
-      "pnl_pct": "-0.257776"
+      "pnl_usd": "-46.44",
+      "pnl_pct": "-0.232992"
     }
   ]
 }
