@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:50:00Z",
+  "updated_at": "2026-12-11T20:41:51Z",
   "snapshots": [
     {
       "date": "2026-10-22",
@@ -180,6 +180,15 @@
       "cash_usd": 1.75,
       "cash_usd_cable": 0,
       "invested_usd": 2280.22
+    },
+    {
+      "date": "2026-12-11",
+      "total_ars": 3839049.53,
+      "total_usd": 2314.82,
+      "cash_ars": 2.58,
+      "cash_usd": 1.75,
+      "cash_usd_cable": 0,
+      "invested_usd": 2313.07
     }
   ],
   "movements": [
@@ -321,11 +330,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "97",
-      "price": "8.2380",
-      "value_usd": "799.09",
+      "price": "8.5700",
+      "value_usd": "831.29",
       "cost_usd": "574.78",
-      "pnl_usd": "224.31",
-      "pnl_pct": "0.390254"
+      "pnl_usd": "256.51",
+      "pnl_pct": "0.446275"
     },
     {
       "ticker": "BTC",
@@ -334,10 +343,10 @@
       "currency": "USD",
       "quantity": "0.01033",
       "price": "48087.00",
-      "value_usd": "496.76",
+      "value_usd": "496.74",
       "cost_usd": "503.71",
-      "pnl_usd": "-6.95",
-      "pnl_pct": "-0.013798"
+      "pnl_usd": "-6.97",
+      "pnl_pct": "-0.013837"
     },
     {
       "ticker": "YPFD",
@@ -345,11 +354,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "151",
-      "price": "3.5479",
-      "value_usd": "535.73",
+      "price": "3.5000",
+      "value_usd": "528.50",
       "cost_usd": "803.62",
-      "pnl_usd": "-267.89",
-      "pnl_pct": "-0.333354"
+      "pnl_usd": "-275.12",
+      "pnl_pct": "-0.342351"
     },
     {
       "ticker": "NVDA",
@@ -357,11 +366,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "53",
-      "price": "5.5666",
-      "value_usd": "295.03",
+      "price": "5.7000",
+      "value_usd": "302.10",
       "cost_usd": "516.77",
-      "pnl_usd": "-221.74",
-      "pnl_pct": "-0.429088"
+      "pnl_usd": "-214.67",
+      "pnl_pct": "-0.415407"
     },
     {
       "ticker": "GGAL",
@@ -369,11 +378,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "52",
-      "price": "2.9540",
-      "value_usd": "153.61",
+      "price": "2.9700",
+      "value_usd": "154.44",
       "cost_usd": "199.32",
-      "pnl_usd": "-45.71",
-      "pnl_pct": "-0.229330"
+      "pnl_usd": "-44.88",
+      "pnl_pct": "-0.225166"
     }
   ]
 }
