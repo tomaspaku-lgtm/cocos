@@ -183,12 +183,12 @@
     },
     {
       "date": "2026-12-11",
-      "total_ars": 3839049.53,
-      "total_usd": 2314.82,
+      "total_ars": 3847889.15,
+      "total_usd": 2320.15,
       "cash_ars": 2.58,
       "cash_usd": 1.75,
       "cash_usd_cable": 0,
-      "invested_usd": 2313.07
+      "invested_usd": 2318.4
     }
   ],
   "movements": [
@@ -316,7 +316,7 @@
       "id": "2026-12-10-03",
       "date": "2026-12-10",
       "type": "Compra",
-      "description": "Compra ~0.0103 BTC en Cocos Crypto (en pesos)",
+      "description": "Compra 0.00987065 BTC en Cocos Crypto (en pesos)",
       "currency": "ARS",
       "amount": -829889.31,
       "amount_usd": -503.71,
@@ -341,12 +341,12 @@
       "name": "Bitcoin (Cocos Crypto)",
       "type": "Cripto",
       "currency": "USD",
-      "quantity": "0.01033",
-      "price": "48087.00",
-      "value_usd": "496.74",
+      "quantity": "0.00987065",
+      "price": "50864.94",
+      "value_usd": "502.07",
       "cost_usd": "503.71",
-      "pnl_usd": "-6.97",
-      "pnl_pct": "-0.013837"
+      "pnl_usd": "-1.64",
+      "pnl_pct": "-0.0033"
     },
     {
       "ticker": "YPFD",
