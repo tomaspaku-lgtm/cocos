@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T20:47:06Z",
+  "updated_at": "2026-12-16T20:42:40Z",
   "snapshots": [
     {
       "date": "2026-10-22",
@@ -207,6 +207,15 @@
       "cash_usd": 1.75,
       "cash_usd_cable": 0,
       "invested_usd": 2335.11
+    },
+    {
+      "date": "2026-12-16",
+      "total_ars": 3865182.47,
+      "total_usd": 2342.81,
+      "cash_ars": 2.58,
+      "cash_usd": 1.75,
+      "cash_usd_cable": 0,
+      "invested_usd": 2341.06
     }
   ],
   "movements": [
@@ -348,11 +357,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "97",
-      "price": "9.2100",
-      "value_usd": "893.37",
+      "price": "9.4700",
+      "value_usd": "918.59",
       "cost_usd": "574.78",
-      "pnl_usd": "318.59",
-      "pnl_pct": "0.554282"
+      "pnl_usd": "343.81",
+      "pnl_pct": "0.598159"
     },
     {
       "ticker": "BTC",
@@ -360,11 +369,11 @@
       "type": "Cripto",
       "currency": "USD",
       "quantity": "0.00987065",
-      "price": "45671.00",
-      "value_usd": "450.80",
+      "price": "42814.10",
+      "value_usd": "422.60",
       "cost_usd": "503.71",
-      "pnl_usd": "-52.91",
-      "pnl_pct": "-0.105041"
+      "pnl_usd": "-81.11",
+      "pnl_pct": "-0.161025"
     },
     {
       "ticker": "YPFD",
@@ -372,11 +381,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "151",
-      "price": "3.6000",
-      "value_usd": "543.60",
+      "price": "3.6100",
+      "value_usd": "545.11",
       "cost_usd": "803.62",
-      "pnl_usd": "-260.02",
-      "pnl_pct": "-0.323561"
+      "pnl_usd": "-258.51",
+      "pnl_pct": "-0.321682"
     },
     {
       "ticker": "NVDA",
@@ -384,11 +393,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "53",
-      "price": "5.3400",
-      "value_usd": "283.02",
+      "price": "5.4800",
+      "value_usd": "290.44",
       "cost_usd": "516.77",
-      "pnl_usd": "-233.75",
-      "pnl_pct": "-0.452329"
+      "pnl_usd": "-226.33",
+      "pnl_pct": "-0.437970"
     },
     {
       "ticker": "GGAL",
