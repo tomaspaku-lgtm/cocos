@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:47:36Z",
+  "updated_at": "2026-12-21T20:47:15Z",
   "snapshots": [
     {
       "date": "2026-10-22",
@@ -234,6 +234,15 @@
       "cash_usd": 1.75,
       "cash_usd_cable": 0,
       "invested_usd": 2543.61
+    },
+    {
+      "date": "2026-12-21",
+      "total_ars": 4248087.72,
+      "total_usd": 2542.32,
+      "cash_ars": 2.58,
+      "cash_usd": 1.75,
+      "cash_usd_cable": 0,
+      "invested_usd": 2540.57
     }
   ],
   "movements": [
@@ -375,11 +384,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "97",
-      "price": "10.4500",
-      "value_usd": "1013.65",
+      "price": "10.2000",
+      "value_usd": "989.40",
       "cost_usd": "574.78",
-      "pnl_usd": "438.87",
-      "pnl_pct": "0.763544"
+      "pnl_usd": "414.62",
+      "pnl_pct": "0.721354"
     },
     {
       "ticker": "BTC",
@@ -387,11 +396,11 @@
       "type": "Cripto",
       "currency": "USD",
       "quantity": "0.00987065",
-      "price": "45491.50",
-      "value_usd": "449.03",
+      "price": "45101.13",
+      "value_usd": "445.18",
       "cost_usd": "503.71",
-      "pnl_usd": "-54.68",
-      "pnl_pct": "-0.108555"
+      "pnl_usd": "-58.53",
+      "pnl_pct": "-0.116198"
     },
     {
       "ticker": "YPFD",
@@ -399,11 +408,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "151",
-      "price": "3.8150",
-      "value_usd": "576.07",
+      "price": "3.9600",
+      "value_usd": "597.96",
       "cost_usd": "803.62",
-      "pnl_usd": "-227.55",
-      "pnl_pct": "-0.283156"
+      "pnl_usd": "-205.66",
+      "pnl_pct": "-0.255917"
     },
     {
       "ticker": "NVDA",
@@ -411,11 +420,11 @@
       "type": "CEDEAR",
       "currency": "USD",
       "quantity": "53",
-      "price": "6.1800",
-      "value_usd": "327.54",
+      "price": "6.2300",
+      "value_usd": "330.19",
       "cost_usd": "516.77",
-      "pnl_usd": "-189.23",
-      "pnl_pct": "-0.366178"
+      "pnl_usd": "-186.58",
+      "pnl_pct": "-0.361050"
     },
     {
       "ticker": "GGAL",
@@ -423,11 +432,11 @@
       "type": "Acción",
       "currency": "USD",
       "quantity": "52",
-      "price": "3.4100",
-      "value_usd": "177.32",
+      "price": "3.4200",
+      "value_usd": "177.84",
       "cost_usd": "199.32",
-      "pnl_usd": "-22.00",
-      "pnl_pct": "-0.110375"
+      "pnl_usd": "-21.48",
+      "pnl_pct": "-0.107766"
     }
   ]
 }
